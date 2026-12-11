@@ -8,7 +8,9 @@ Host-Managed SMR Drives
 
 ## Step 1 — Verify before formatting
 
-`uname -r                                  # 7.2.x or higher`
-`ls -l /dev/disk/by-id/                    # write down the serial→bay map (video + ops)`
-`blkzone info /dev/sdX | head -3           # per drive: expect "Zone model: host-managed"`
+```
+uname -r                                  # 7.2.x or higher
+ls -l /dev/disk/by-id/                    # write down the serial→bay map (video + ops)
+blkzone info /dev/sdX | head -3           # per drive: expect "Zone model: host-managed"
+```
 
